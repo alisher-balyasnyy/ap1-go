@@ -54,6 +54,10 @@ func (c *Catalog) All() []Book {
 	return out
 }
 
+func (c *Catalog) Len() int {
+	return len(c.books)
+}
+
 type Finder interface {
 	FindByID(id int) (Book, error)
 }
