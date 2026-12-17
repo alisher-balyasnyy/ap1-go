@@ -53,4 +53,23 @@ func main() {
 	fmt.Println(errors.Is(err, catalog.ErrNotFound))
 
 	show(fakeFinder{}, 7)
+
+	// b1
+	type Member struct {
+		ID    int
+		Name  string
+		Email string
+	}
+
+	m1 := Member{
+		ID:    1,
+		Name:  "Alisher",
+		Email: "alisher123@gmail.com",
+	}
+
+	var m2 Member
+
+	fmt.Println("%v+", m1)
+	fmt.Println("%v+", m2)
+
 }
