@@ -6,8 +6,8 @@ import (
 
 func main() {
 	// goroutine
-	// go fmt.Println("Hello from goroutine")
-	// fmt.Println("Main ends")
+	go fmt.Println("Hello from goroutine")
+	fmt.Println("Main ends")
 
 	// 	var wg sync.WaitGroup
 
@@ -29,14 +29,15 @@ func main() {
 	// ch <- 1
 	// fmt.Println(<-ch)
 
-	ch := make(chan int, 2)
+	// 	ch := make(chan int, 2)
 
-	ch <- 15
-	ch <- 5
+	// 	ch <- 15
+	// 	ch <- 5
 
-	close(ch)
+	// 	close(ch)
 
-	for value := range ch {
-		fmt.Println(value)
-	}
+	// 	for value := range ch {
+	// 		fmt.Println(value)
+	// 	}
+	// }
 }
